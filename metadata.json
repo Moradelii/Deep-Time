@@ -1,0 +1,6 @@
+{
+  "name": "Tiempo Profundo",
+  "description": "Una experiencia interactiva e inmersiva que comprime los 4.600 millones de años de historia geológica de la Tierra en un calendario anual recorrible.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
